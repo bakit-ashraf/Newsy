@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsy — Standings</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-shell">
+    <header class="site-header">
+        <div class="header-top">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Newsy logo" id="logo">
+                <h1>Newsy</h1>
+            </a>
+            <p class="header-meta"><i class="fa-regular fa-clock me-1"></i> Fri 18 Dec, 2026 · 07:55 PM</p>
+        </div>
+
+        <nav class="site-nav" aria-label="Main">
+            <div class="nav-inner">
+                <ul class="nav-primary">
+                    <li>
+                        <a class="nav-link" href="index.html">
+                            <i class="fa-solid fa-house"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-divider" aria-hidden="true"></li>
+                    <li class="nav-group sports" aria-label="Sports">
+                        <span class="nav-group-label"><i class="fa-solid fa-futbol"></i> Sports</span>
+                        <a class="nav-link" href="matches.html"><i class="fa-regular fa-flag"></i> Matches</a>
+                        <a class="nav-link active" aria-current="page" href="standing.html"><i class="fa-solid fa-chart-column"></i> Standings</a>
+                        <a class="nav-link" href="stats.html"><i class="fa-solid fa-chart-simple"></i> Stats</a>
+                    </li>
+                    <li class="nav-divider" aria-hidden="true"></li>
+                    <li class="nav-group entertainment" aria-label="Entertainment">
+                        <span class="nav-group-label"><i class="fa-solid fa-tv"></i> Entertain</span>
+                        <a class="nav-link" href="more.html"><i class="fa-solid fa-newspaper"></i> Latest</a>
+                        <a class="nav-link" href="more.html"><i class="fa-solid fa-film"></i> Cinema</a>
+                        <a class="nav-link" href="more.html"><i class="fa-solid fa-music"></i> Music</a>
+                    </li>
+                    <li class="nav-divider" aria-hidden="true"></li>
+                    <li>
+                        <a class="nav-link" href="convert.html">
+                            <i class="fa-solid fa-coins"></i> Convert
+                        </a>
+                    </li>
+                </ul>
+                <form class="search-form" role="search" action="#" method="get">
+                    <input class="form-control" type="search" name="q" placeholder="Search news…" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </nav>
+    </header>
+
+    <div class="content-row">
+        <main class="content-main">
+            <h2 class="section-title">
+                <i class="fa-solid fa-chart-column"></i> Standings
+            </h2>
+
+            <div class="table-panel">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0 standings-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col">Team</th>
+                                <th scope="col" class="text-center">P</th>
+                                <th scope="col" class="text-center">W</th>
+                                <th scope="col" class="text-center">D</th>
+                                <th scope="col" class="text-center">L</th>
+                                <th scope="col" class="text-center">GF</th>
+                                <th scope="col" class="text-center">GA</th>
+                                <th scope="col" class="text-center">GD</th>
+                                <th scope="col" class="text-center">Pts</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="table-rank-1">
+                                <td><span class="rank-badge">1</span></td>
+                                <td class="fw-semibold">Pyramids FC</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">0</td>
+                                <td class="text-center">0</td>
+                                <td class="text-center">25</td>
+                                <td class="text-center">4</td>
+                                <td class="text-center text-success">+21</td>
+                                <td class="text-center fw-bold">33</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">2</span></td>
+                                <td class="fw-semibold">Al Ahly</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">8</td>
+                                <td class="text-center">2</td>
+                                <td class="text-center">1</td>
+                                <td class="text-center">21</td>
+                                <td class="text-center">10</td>
+                                <td class="text-center text-success">+11</td>
+                                <td class="text-center fw-bold">26</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">3</span></td>
+                                <td class="fw-semibold">Zamalek</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">7</td>
+                                <td class="text-center">2</td>
+                                <td class="text-center">2</td>
+                                <td class="text-center">14</td>
+                                <td class="text-center">7</td>
+                                <td class="text-center text-success">+7</td>
+                                <td class="text-center fw-bold">23</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">4</span></td>
+                                <td class="fw-semibold">Ceramica Cleopatra</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">6</td>
+                                <td class="text-center">2</td>
+                                <td class="text-center">3</td>
+                                <td class="text-center">16</td>
+                                <td class="text-center">10</td>
+                                <td class="text-center text-success">+6</td>
+                                <td class="text-center fw-bold">20</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">5</span></td>
+                                <td class="fw-semibold">Ittihad Alexandria</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">5</td>
+                                <td class="text-center">4</td>
+                                <td class="text-center">2</td>
+                                <td class="text-center">14</td>
+                                <td class="text-center">9</td>
+                                <td class="text-center text-success">+5</td>
+                                <td class="text-center fw-bold">19</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">6</span></td>
+                                <td class="fw-semibold">ZED FC</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">5</td>
+                                <td class="text-center">3</td>
+                                <td class="text-center">3</td>
+                                <td class="text-center">16</td>
+                                <td class="text-center">12</td>
+                                <td class="text-center text-success">+4</td>
+                                <td class="text-center fw-bold">18</td>
+                            </tr>
+                            <tr>
+                                <td><span class="rank-badge">7</span></td>
+                                <td class="fw-semibold">Future FC</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center">5</td>
+                                <td class="text-center">3</td>
+                                <td class="text-center">3</td>
+                                <td class="text-center">15</td>
+                                <td class="text-center">11</td>
+                                <td class="text-center text-success">+4</td>
+                                <td class="text-center fw-bold">18</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note text-secondary small mt-2 mb-0">P = Played · W = Won · D = Drawn · L = Lost · GF = Goals For · GA = Goals Against · GD = Goal Difference</p>
+            </div>
+        </main>
+
+        <aside class="content-aside">
+            <div class="widget-card" id="weather">
+                <img src="images/weather.png" class="weather-img" title="Mostly clear" alt="Mostly clear">
+                <h3>16° C</h3>
+                <p class="city mb-0">Cairo</p>
+            </div>
+            <div class="widget-card" id="currency">
+                <div class="currency-row"><span class="code">USD</span><span class="rate">54.2230</span></div>
+                <div class="currency-row"><span class="code">SAR</span><span class="rate">14.4548</span></div>
+                <div class="currency-row"><span class="code">EUR</span><span class="rate">58.0132</span></div>
+                <div class="currency-row"><span class="code">GBP</span><span class="rate">68.9825</span></div>
+            </div>
+            <div class="widget-card" id="live-matchs">
+                <div class="live-match-mini">
+                    <span>Smouha</span>
+                    <img class="flag" src="images/egypt-flag.jpg" alt="Smouha">
+                    <span class="score">20:00</span>
+                    <img class="flag" src="images/Saudi-Arabia-flag.jpg" alt="Pyramids">
+                    <span>Pyramids</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 <a href="index.html">Newsy</a>. All rights reserved.</p>
+    </footer>
+</div>
+
+</body>
+</html>
+

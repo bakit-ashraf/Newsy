@@ -1,0 +1,6 @@
+h1 ::before{
+    color: red;
+}
+h1 {
+   background-color: linear-gardient(to top ,red,yellow)
+}

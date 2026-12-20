@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Newsy — Home</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-top">
+          <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="Newsy logo" id="logo" />
+            <h1>Newsy</h1>
+          </a>
+          <p class="header-meta">
+            <i class="fa-regular fa-clock me-1"></i> Fri 18 Dec, 2026 · 07:16 PM
+          </p>
+        </div>
+
+        <nav class="site-nav" aria-label="Main">
+          <div class="nav-inner">
+            <ul class="nav-primary">
+              <li>
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="index.html"
+                >
+                  <i class="fa-solid fa-house"></i> Home
+                </a>
+              </li>
+
+              <li class="nav-divider" aria-hidden="true"></li>
+
+              <li class="nav-group sports" aria-label="Sports">
+                <span class="nav-group-label"
+                  ><i class="fa-solid fa-futbol"></i> Sports</span
+                >
+                <a class="nav-link" href="matches.html"
+                  ><i class="fa-regular fa-flag"></i> Matches</a
+                >
+                <a class="nav-link" href="standing.html"
+                  ><i class="fa-solid fa-chart-column"></i> Standings</a
+                >
+                <a class="nav-link" href="stats.html"
+                  ><i class="fa-solid fa-chart-simple"></i> Stats</a
+                >
+              </li>
+
+              <li class="nav-divider" aria-hidden="true"></li>
+
+              <li class="nav-group entertainment" aria-label="Entertainment">
+                <span class="nav-group-label"
+                  ><i class="fa-solid fa-tv"></i> Entertain</span
+                >
+                <a class="nav-link" href="more.html"
+                  ><i class="fa-solid fa-newspaper"></i> Latest</a
+                >
+                <a class="nav-link" href="more.html"
+                  ><i class="fa-solid fa-film"></i> Cinema</a
+                >
+                <a class="nav-link" href="more.html"
+                  ><i class="fa-solid fa-music"></i> Music</a
+                >
+              </li>
+
+              <li class="nav-divider" aria-hidden="true"></li>
+
+              <li>
+                <a class="nav-link" href="convert.html">
+                  <i class="fa-solid fa-coins"></i> Convert
+                </a>
+              </li>
+            </ul>
+
+            <form class="search-form" role="search" action="#" method="get">
+              <input
+                class="form-control"
+                type="search"
+                name="q"
+                placeholder="Search news…"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </nav>
+      </header>
+
+      <div class="content-row">
+        <main class="content-main">
+          <div
+            class="alert alert-danger d-flex align-items-center gap-2"
+            role="alert"
+          >
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span
+              >Couldn't fetch latest headlines. Showing sample content.</span
+            >
+          </div>
+
+          <section class="category-box">
+            <div class="category-head">
+              <h2 class="text-success">
+                <i class="fa-solid fa-futbol me-2"></i>Sports
+              </h2>
+              <a href="more.html"
+                >More <i class="fa-solid fa-arrow-right ms-1"></i
+              ></a>
+            </div>
+            <div class="row g-3">
+              <div class="col-lg-4 col-md-6">
+                <article class="news-card card h-100 border-0">
+                  <a href="sport-contact.html">
+                    <img
+                      src="https://assets.kooora.com/images/v3/getty-2299546538/crop/MM5DGOBUGA5DEMJWGA5G433XMU5DCMBVHE5DCMRW/GettyImages-2299546538.jpg?quality=60&auto=webp&format=pjpg&width=1080"
+                      class="card-img-top"
+                      alt="Zamalek travel"
+                    />
+                  </a>
+                  <div class="card-body">
+                    <a href="sport-contact.html"
+                      ><h3 class="card-title">
+                        برشلومة إلى نهائى كاس العالم للمنتخبات
+                      </h3></a
+                    >
+                    <p>
+                      class="card-text"منافس ريال مدريد يستحضر ذكريات مورينيو
+                      المؤلمة مع برشلونة · برشلونة يترقب فرصة ذهبية لخطف قائدز.
+                    </p>
+                    <div class="card-meta">
+                      <span
+                        ><i class="fa-regular fa-calendar me-1"></i>الخميس، 17
+                        ديسمبر 2026</span
+                      >
+                      <span
+                        ><i class="fa-regular fa-user me-1"></i>ياسمين
+                        يحيى</span
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <article class="news-card card h-100 border-0">
+                  <a href="sport-contact.html">
+                    <img
+                      src="https://assets.kooora.com/images/v3/getty-2299546538/crop/MM5DGOBUGA5DEMJWGA5G433XMU5DCMBVHE5DCMRW/GettyImages-2299546538.jpg?quality=60&auto=webp&format=pjpg&width=1080"
+                      class="card-img-top"
+                      alt="Al Ahly match"
+                    />
+                  </a>
+                  <div class="card-body">
+                    <a href="sport-contact.html"
+                      ><h3 class="card-title">م;hvg, hkag,jn</h3></a
+                    >
+                    <p class="card-text">
+                      حقق كارلو أنشيلوتي كمدرب ما بين 30 و32 لقبًا بحسب المصادر
+                      الرياضية المختلفة (مع اختلافات في احتساب بعض
+                    </p>
+                    <div class="card-meta">
+                      <span
+                        ><i class="fa-regular fa-calendar me-1"></i>الخميس، 17
+                        ديسمبر 2026</span
+                      >
+                      <span
+                        ><i class="fa-regular fa-user me-1"></i>عمر hgsud]</span
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="category-box entertainment">
+            <div class="category-head">
+              <h2 class="text-warning">
+                <i class="fa-solid fa-tv me-2"></i>Entertainment
+              </h2>
+              <a href="more.html" class="text-warning"
+                >More <i class="fa-solid fa-arrow-right ms-1"></i
+              ></a>
+            </div>
+            <div class="row g-3">
+              <div class="col-lg-4 col-md-6">
+                <article class="news-card card h-100 border-0">
+                  <a href="sport-contact.html">
+                    <img
+                      src="https://assets.kooora.com/images/v3/getty-1240189375/crop/MM5DCNJZG45DQOJYHJXG653FHIYDUOBT/GettyImages-1240189375.jpg?quality=60&auto=webp&format=pjpg&width=1080"
+                      class="card-img-top"
+                      alt="Story"
+                    />
+                  </a>
+                  <div class="card-body">
+                    <a href="sport-contact.html" class="text-warning">
+                      <h3 class="card-title">
+                        بيراميدز يستضيف الهلال السوداني في دوري أبطال أفريقيا
+                      </h3>
+                    </a>
+                    <p class="card-text">
+                      يستعد بيراميدز لمواجهة الهلال السوداني في الجولة الثالثة
+                      من دور المجموعات بدوري أبطال أفريقيا، سعيًا لمواصلة
+                      انتصاراته وتصدر المجموعة.
+                    </p>
+                    <div class="card-meta">
+                      <span>
+                        <i class="fa-regular fa-calendar me-1"></i>الجمعة، 18
+                        ديسمبر 2026
+                      </span>
+                      <span>
+                        <i class="fa-regular fa-user me-1"></i>ياسمين يحيى
+                      </span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-lg-4 col-md-6">
+                <article class="news-card card h-100 border-0">
+                  <a href="sport-contact.html">
+                    <img
+                      src="https://img.youm7.com/xlarge/20261203010223223_300.jpg"
+                      class="card-img-top"
+                      alt="Story"
+                    />
+                  </a>
+                  <div class="card-body">
+                    <a href="sport-contact.html" class="text-warning">
+                      <h3 class="card-title">
+                        الزمالك يختتم استعداداته لمواجهة يانج أفريكانز
+                      </h3>
+                    </a>
+                    <p class="card-text">
+                      يخوض الزمالك مرانه الأخير استعدادًا لمواجهة يانج أفريكانز
+                      التنزاني، ضمن منافسات الجولة الثالثة من دور المجموعات
+                      لدوري أبطال أفريقيا.
+                    </p>
+                    <div class="card-meta">
+                      <span>
+                        <i class="fa-regular fa-calendar me-1"></i>الجمعة، 18
+                        ديسمبر 2026
+                      </span>
+                      <span>
+                        <i class="fa-regular fa-user me-1"></i>عمر أنور
+                      </span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-lg-4 col-md-6">
+                <article class="news-card card h-100 border-0">
+                  <a href="sport-contact.html">
+                    <img
+                      src="https://img.youm7.com/xlarge/202605060637333733_427.jpg"
+                      class="card-img-top"
+                      alt="Story"
+                    />
+                  </a>
+                  <div class="card-body">
+                    <a href="sport-contact.html" class="text-warning">
+                      <h3 class="card-title">
+                        الأهلي يواصل استعداداته لمواجهة الرجاء المغربي
+                      </h3>
+                    </a>
+                    <p class="card-text">
+                      يواصل الأهلي تدريباته استعدادًا لمواجهة الرجاء المغربي،
+                      ضمن منافسات الجولة الثالثة من دور المجموعات ببطولة كأس
+                      الكونفدرالية الأفريقية.
+                    </p>
+                    <div class="card-meta">
+                      <span>
+                        <i class="fa-regular fa-calendar me-1"></i>الجمعة، 18
+                        ديسمبر 2026
+                      </span>
+                      <span>
+                        <i class="fa-regular fa-user me-1"></i>ياسمين يحيى
+                      </span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <aside class="content-aside">
+          <div class="widget-card" id="weather">
+            <img
+              src="images/weather.png"
+              class="weather-img"
+              title="Cloudy"
+              alt="Cloudy"
+            />
+            <h3>16° C</h3>
+            <p class="city mb-0">Cairo</p>
+          </div>
+          <div class="widget-card" id="currency">
+            <div class="currency-row">
+              <span class="code">USD</span><span class="rate">53.87</span>
+            </div>
+            <div class="currency-row">
+              <span class="code">SAR</span><span class="rate">14.36</span>
+            </div>
+            <div class="currency-row">
+              <span class="code">EUR</span><span class="rate">56.42</span>
+            </div>
+            <div class="currency-row">
+              <span class="code">Gold</span><span class="rate">6,695</span>
+            </div>
+          </div>
+          <div class="widget-card" id="live-matchs">
+            <div class="live-match-mini">
+              <span>Egypt</span>
+              <img class="flag" src="images/egypt-flag.jpg" alt="Egypt" />
+              <span class="score">3:2</span>
+              <img
+                class="flag"
+                src="images/Saudi-Arabia-flag.jpg"
+                alt="Saudi"
+              />
+              <span>Saudi</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="site-footer">
+        <p>&copy; 2026 <a href="index.html">Newsy</a>. All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
